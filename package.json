@@ -1,0 +1,8 @@
+{
+  "name": "hackpad-static-checks",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/static.test.js"
+  }
+}
