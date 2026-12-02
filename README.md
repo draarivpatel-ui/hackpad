@@ -1,12 +1,12 @@
 # AarivPad - My 3x3 Mechanical Macropad + EC11 Rotary Encoder + OLED
 
-**Try the Live Interactive 3D Hardware Workbench & KMK Simulator:** [https://aariv.me/hackpad/](https://aariv.me/hackpad/)
+**Try the Live Interactive 3D Hardware Workbench & KMK Simulator:** [https://aariv.xyz/hackpad/](https://aariv.xyz/hackpad/)
 
 ![AarivPad Interactive Workbench and Hardware Inspector](screenshot.png)
 
 I designed and built **AarivPad** for the Hack Club Stardance **Hackpad** mission. It is a custom 3x3 mechanical macropad powered by a **Seeed Studio XIAO RP2040**, an **Alps EC11 rotary encoder** with push-button switch, a **0.91" 128x32 SSD1306 I2C OLED status display**, and four **SK6812 MINI-E reverse-mount addressable RGB underglow LEDs**.
 
-Alongside the complete KiCad 8 schematic, 2-layer routed PCB, JLCPCB Gerber archive, parametric OpenSCAD enclosure STLs, and CircuitPython KMK firmware, I also built an interactive browser workbench at [https://aariv.me/hackpad/](https://aariv.me/hackpad/) so you can test all 9 keys across all 3 macro layers, spin the EC11 encoder, inspect the 2-layer copper traces, and orbit the exploded 3D CAD assembly directly in your browser.
+Alongside the complete KiCad 8 schematic, 2-layer routed PCB, JLCPCB Gerber archive, parametric OpenSCAD enclosure STLs, and CircuitPython KMK firmware, I also built an interactive browser workbench at [https://aariv.xyz/hackpad/](https://aariv.xyz/hackpad/) so you can test all 9 keys across all 3 macro layers, spin the EC11 encoder, inspect the 2-layer copper traces, and orbit the exploded 3D CAD assembly directly in your browser.
 
 
 ## Why I Built This
@@ -81,7 +81,7 @@ I wrote the firmware in CircuitPython using **KMK** (`kmk_keyboard`, `Layers`, `
 
 ## Repository Structure & How to Explore It
 
-- **Interactive Browser Workbench**: Open [https://aariv.me/hackpad/](https://aariv.me/hackpad/) (or open `index.html` locally) to test the 9-key KMK macro simulator with Web Audio mechanical switch clicks, rotate the EC11 encoder, inspect the 2-layer PCB traces (`F.Cu`, `B.Cu`, `F.SilkS`), and orbit the 3D exploded CAD assembly.
+- **Interactive Browser Workbench**: Open [https://aariv.xyz/hackpad/](https://aariv.xyz/hackpad/) (or open `index.html` locally) to test the 9-key KMK macro simulator with Web Audio mechanical switch clicks, rotate the EC11 encoder, inspect the 2-layer PCB traces (`F.Cu`, `B.Cu`, `F.SilkS`), and orbit the 3D exploded CAD assembly.
 - **KiCad 8 Design Files**: Open `pcb/aarivpad.kicad_pro` in KiCad 8 to inspect the schematic (`pcb/aarivpad.kicad_sch`) and routed PCB (`pcb/aarivpad.kicad_pcb`). Fabrication-ready Gerbers are zipped at `pcb/gerbers/aarivpad-gerbers.zip`.
 - **3D Enclosure CAD**: Open `cad/aarivpad_case.scad` in OpenSCAD or slice `cad/bottom_case.stl`, `cad/switch_plate.stl`, and `cad/encoder_knob.stl` directly in Bambu Studio / PrusaSlicer.
 - **Firmware**: Copy `firmware/code.py` onto your XIAO RP2040's `CIRCUITPY` drive with the `kmk` and `adafruit_displayio_ssd1306` libraries installed.
